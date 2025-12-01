@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  scroll-behavior: smooth;
+  background: #FFF;
+  font-family: "Cairo", sans-serif;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  background: transparent;
+}
+
+.header__select {
+  border-radius: 14px 0px 0px 14px;
+  border: 1px solid var(--Grey-02, #E1E1E1);
+}
+
+.header__blog {
+  border-radius: 0px 14px 14px 0px;
+  border: 1px solid var(--Grey-02, #E1E1E1);
+  background: #F8F8F8;
+
+}
+
+.input {
+  padding: 13px 0;
+  padding-left: 29px;
+}
+
+.header__border {
+  border-left: 1px solid #E1E1E1;
+}
+
+.active {
+  display: flex;
+}
+
+.main__header {
+  background: #FFF;
+  box-shadow: 0px 29px 39px 0px rgba(0, 0, 0, 0.01);
+}
